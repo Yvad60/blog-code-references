@@ -1,9 +1,11 @@
+import { Module } from "@nestjs/common";
 import { NestFactory } from "@nestjs/core";
 
-class AppModule {} // Just an empty class for now
+@Module({})
+class AppModule {}
 
 const bootstrapp = async () => {
-  const app = await NestFactory.create(AppModule); // we create the app with our module
+  const app = await NestFactory.create(AppModule);
   await app.listen(3000);
 };
 
